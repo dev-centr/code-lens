@@ -5,6 +5,7 @@
 ### Changed
 
 - Repository transferred from `AMDphreak/code-lens` to [`dev-centr/code-lens`](https://github.com/dev-centr/code-lens). Live demo: [dev-centr.github.io/code-lens](https://dev-centr.github.io/code-lens/).
+- **Demo (`@code-lens/demo`)** — Vite dev dependency raised to `^6.4.6` (from `^6.0.0` / lockfile 6.4.2). Includes the [6.4.6 security fix](https://github.com/vitejs/vite/security/advisories/GHSA-p4f5-76q4-ffq7) for remote code execution when the dev server is exposed to the network (`--host` / `server.host`), plus earlier 6.4.x dev-server hardening (for example [GHSA-8g5g-mxqh-grgj](https://github.com/vitejs/vite/security/advisories/GHSA-8g5g-mxqh-grgj) in 6.4.5). Default `pnpm dev` binds to localhost only; production GitHub Pages output is unaffected.
 
 ## [0.3.13] - 2026-05-29
 
